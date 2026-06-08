@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samuek128.github.io/peliculas/sitemap.xml
